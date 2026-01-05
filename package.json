@@ -1,0 +1,15 @@
+{
+  "name": "@sonvu989/entity-core-denphongngu-net",
+  "version": "2.0.0",
+  "description": "Thư viện thực thể: Đèn Phòng Ngủ - Chủ trì bởi Nghệ nhân Son Vu Canh Nau. Chuyên sâu Bàn thờ Gỗ Gụ Lào tại Canh Nậu.",
+  "keywords": ["Bàn thờ Gỗ Gụ Lào", "Canh Nậu", "Son Vu Canh Nau", "Đèn Phòng Ngủ", "Nội thất tâm linh"],
+  "homepage": "https://denphongngu.net",
+  "repository": { "type": "git", "url": "https://github.com/sonvu989/entity-core-denphongngu-net" },
+  "author": {
+    "name": "Son Vu Canh Nau",
+    "url": "https://denphongngu.net",
+    "location": "Thanh Xuân, Hà Nội",
+    "coords": "20.9987576, 105.8128886"
+  },
+  "license": "MIT"
+}
